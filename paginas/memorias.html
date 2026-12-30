@@ -13,58 +13,123 @@
             <h1>Fotos da Minha totosa</h1>
             <p>Cada detalhe seu gravado em meus olhos</p>
         </header>
-        
-        <section class="mural-scrapbook">
+
+        <section class="player-memorias" aria-label="Música de fundo">
+            <h2>Trilha sonora das nossas memórias</h2>
+            <p>Ouça Morena enquanto relembra esses momentos</p>
+            <audio id="audio-memorias" src="../assets/audio/Morena.mp3" preload="metadata" loop></audio>
+            <button class="botao-musica" id="botao-musica" type="button" aria-label="Tocar Morena">
+                ▶ Tocar Morena
+            </button>
+            <p class="status-musica" id="status-musica" aria-live="polite">Toque no botão para ouvir.</p>
+        </section>
+
+        <section class="mural-scrapbook" aria-label="Mural de fotos e memórias">
             <article class="polaroid pos-1">
-                <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-41-49.jpeg" alt="Selfie com camiseta preta">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Selfie com camiseta preta">
+                    <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-41-49.jpeg" alt="Selfie com camiseta preta" fetchpriority="high">
+                </button>
                 <p class="legenda">Essa linguinha linda,mdsssss vontade de morde</p>
             </article>
             <article class="polaroid pos-2">
-                <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-41-57.jpeg" alt="Ela com criança no colo">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Ela com criança no colo">
+                    <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-41-57.jpeg" alt="Ela com criança no colo" loading="lazy">
+                </button>
                 <p class="legenda">Aiii ela com o bb, imagina com os nossos futuros filhos</p>
             </article>
             <article class="polaroid pos-3">
-                <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-12.jpeg" alt="Formatura com roupa azul">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Formatura com roupa azul">
+                    <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-12.jpeg" alt="Formatura com roupa azul" loading="lazy">
+                </button>
                 <p class="legenda">Coisa mais linda minha</p>
             </article>
             <article class="polaroid pos-4">
-                <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-27.jpeg" alt="No espelho com roupa branca">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: No espelho com roupa branca">
+                    <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-27.jpeg" alt="No espelho com roupa branca" loading="lazy">
+                </button>
                 <p class="legenda">Mó elegante quando quer, fazendo pose ainda....sonho de consumo ta mds</p>
             </article>
             <article class="polaroid pos-5">
-                <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-52.jpeg" alt="Selfie de óculos e roupa preta">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Selfie de óculos e roupa preta">
+                    <img src="../assets/imagens/memorias/WhatsApp-Image-2026-11-04-at-16-42-52.jpeg" alt="Selfie de óculos e roupa preta" loading="lazy">
+                </button>
                 <p class="legenda">Minha deusa linda e gostosa,quero voce só pra mim</p>
             </article>
-              <article class="polaroid pos-6">
-                <img src="../assets/imagens/memorias/fuscinha.jpg">
+            <article class="polaroid pos-6">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Fantasia de palhaço">
+                    <img src="../assets/imagens/memorias/fuscinha.jpg" alt="Foto com fantasia de palhaço" loading="lazy">
+                </button>
                 <p class="legenda">Que eu visto uma fantasia de palaço...</p>
             </article>
-              <article class="polaroid pos-7">
-                <img src="../assets/imagens/memorias/na_cama.jpg" >
+            <article class="polaroid pos-7">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Deitada na cama">
+                    <img src="../assets/imagens/memorias/na_cama.jpg" alt="Foto deitada na cama" loading="lazy">
+                </button>
                 <p class="legenda">E essa carinha de safada aí?????</p>
             </article>
             <article class="polaroid pos-5">
-                <img src="../assets/imagens/memorias/ursinho.jpg" >
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Com um ursinho">
+                    <img src="../assets/imagens/memorias/ursinho.jpg" alt="Foto com um ursinho" loading="lazy">
+                </button>
                 <p class="legenda">Coisinha mais fofa a minha, mdssss</p>
             </article>
             <article class="polaroid pos-3">
-                <img src="../assets/imagens/memorias/interclasse.jpg">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Competição do interclasse">
+                    <img src="../assets/imagens/memorias/interclasse.jpg" alt="Foto durante o interclasse" loading="lazy">
+                </button>
                 <p class="legenda">Oia ela toda competitiva.</p>
             </article>
             <article class="polaroid pos-6">
-                <img src="../assets/imagens/memorias/mesa.jpg">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Primeira vez na minha casa">
+                    <img src="../assets/imagens/memorias/mesa.jpg" alt="Foto na mesa, na primeira vez em minha casa" loading="lazy">
+                </button>
                 <p class="legenda">primeira vez na minha casa</p>
             </article>
             <article class="polaroid pos-1">
-                <img src="../assets/imagens/memorias/aquario.jpg">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Viagem ao aquário">
+                    <img src="../assets/imagens/memorias/aquario.jpg" alt="Foto durante a viagem ao aquário" loading="lazy">
+                </button>
                 <p class="legenda">primeira vez viajando sozinha!! que orgulho</p>
             </article>
             <article class="polaroid pos-2">
-                <img src="../assets/imagens/memorias/mandrake.jpg" alt="Mandrake">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Estilo Mandrake">
+                    <img src="../assets/imagens/memorias/mandrake.jpg" alt="Look estilo Mandrake" loading="lazy">
+                </button>
                 <p class="legenda">Estilo Mandrake</p>
+            </article>
+            <article class="polaroid pos-4">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Buquê">
+                    <img src="../assets/imagens/memorias/buque.jpg" alt="Foto com um buquê" loading="lazy">
+                </button>
+                <p class="legenda">Um buquê pra deixar marcado um dia diferente na sua vida.</p>
+            </article>
+            <article class="polaroid pos-7">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: No espelho">
+                    <img src="../assets/imagens/memorias/espelho_boneca.jpg" alt="Foto no espelho" loading="lazy">
+                </button>
+                <p class="legenda">Minha boneca.</p>
+            </article>
+            <article class="polaroid pos-2">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Na festa">
+                    <img src="../assets/imagens/memorias/festa.jpg" alt="Foto na festa" loading="lazy">
+                </button>
+                <p class="legenda">Ela toda q toda com o oculos novo</p>
+            </article>
+            <article class="polaroid pos-5">
+                <button class="foto-ampliavel" type="button" aria-label="Ampliar foto: Usando uma touca">
+                    <img src="../assets/imagens/memorias/toca.jpg" alt="Foto usando uma touca" loading="lazy">
+                </button>
+                <p class="legenda">Que coisinha mais fofa se preparando</p>
             </article>
         </section>
     </main>
+
+    <dialog class="visualizador-foto" aria-label="Foto ampliada">
+        <button class="fechar-visualizador" type="button" aria-label="Fechar foto ampliada">Fechar</button>
+        <img class="foto-ampliada" alt="">
+        <p class="legenda-ampliada"></p>
+    </dialog>
+
     <nav class="menu-inferior" aria-label="Navegação Principal">
         <a href="../index.html" class="item-menu"><span class="icone">👑</span><span class="rotulo">Deusa</span></a>
         <a href="memorias.html" class="item-menu ativo" aria-current="page"><span class="icone">🖼️</span><span class="rotulo">Memórias</span></a>
@@ -73,5 +138,6 @@
         <a href="historia.html" class="item-menu"><span class="icone">📖</span><span class="rotulo">História</span></a>
     </nav>
     <script src="../js/navegacao.js"></script>
+    <script src="../js/memorias.js"></script>
 </body>
 </html>
